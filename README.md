@@ -1,5 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome!;Joyin;&size=30px;)](https://git.io/typing-svg)<br>
-<img src="image/JoyinJoester_ba-style@nulla.top (1).png" alt="">
+<img src="image/JoyinJoester_ba-style@nulla.top (1).webp" alt="">
 <br>
 
 
@@ -22,8 +22,8 @@
 |-----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 |![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=JoyinJoester&show_icons=true&theme=midnight-purple) |![B站统计](https://stats.justsong.cn/api/bilibili/?id=487993033&theme=dark)|
 |![](https://count.getloli.com/get/@JoyinJoester.github.readme)|[![State-of-the-art Shitcode](https://img.shields.io/static/v1?label=State-of-the-art&message=Shitcode&color=7B5804)](https://github.com/trekhleb/state-of-the-art-shitcode)                          ![tip](https://badgen.net/badge/php/8.1/orange?icon=php)                                   ![tip](https://badgen.net/badge/python/3.1.6/green?icon=packagephobia)|
-|<img src="/image/Mantic.png" alt="" width="300px">|<img src="/image/Windows 11.png" alt="" width="300px">|
-<img src="/image/gdyg.png" alt="">
+|<img src="/image/Mantic.webp" alt="" width="300px">|<img src="/image/Windows 11.webp" alt="" width="300px">|
+<img src="/image/gdyg.webp" alt="">
 
 
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=JoyinJoester&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
