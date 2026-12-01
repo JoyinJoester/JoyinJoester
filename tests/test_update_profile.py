@@ -1,7 +1,9 @@
+import io
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
+from contextlib import redirect_stdout
 from pathlib import Path
 from urllib.error import URLError
 
@@ -71,7 +73,9 @@ class ProfileTests(unittest.TestCase):
             path = output / "test.svg"
             original = '<svg xmlns="http://www.w3.org/2000/svg"><title>Previous data</title></svg>'
             path.write_text(original, encoding="utf-8")
-            save_group(output, ("test.svg",), unavailable)
+            with redirect_stdout(io.StringIO()) as log:
+                save_group(output, ("test.svg",), unavailable)
+            self.assertIn("Keeping previous test.svg", log.getvalue())
             self.assertEqual(path.read_text(encoding="utf-8"), original)
             with self.assertRaises(URLError):
                 save_group(output, ("missing.svg",), unavailable)
